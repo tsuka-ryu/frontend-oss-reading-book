@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:18:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:17:33 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-11-29（日）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-11-29.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-11-29.html</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Next.js 16.5.0-rc.0 が出て、Turbopack の「モジュール単位で先に minify してからチャンク化する」設定が安定版でも既定になりました。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-11-28（土）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-11-28.html</link>
