@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:17:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:19:41 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-01（火）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-01.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-01.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[React が、同じプロセスの中で Flight（RSC）の描画結果を SSR に「バイト列を介さず」渡す仕組み（`enableFlightTee`、実験的）を8件のコミットで一気に入れました。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-11-30（月）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-11-30.html</link>

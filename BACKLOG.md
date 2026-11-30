@@ -478,3 +478,4 @@
 - Turbopackのavailability管理：モジュール集合からチャンクグループ番号のビットマップ（roaring）への置き換えと、グラフ局所の番号を境界で正体（ChunkGroupKey）に戻す設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/98685、2026-10-25 追記）
 - Svelteのカスタムレンダラー（`push_renderer`とexport条件でDOM操作を差し替える設計）（パート: 新規、出典: https://github.com/sveltejs/svelte/pull/18042、2026-11-21 追記）
 - oxcパーサーのunambiguousモード：await識別子の文をチェックポイントで巻き戻してmoduleとして再パースする設計（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/30127、2026-11-28 追記）
+- React Flightのtee（Flightの描画結果を同一プロセスのSSRへ値のまま渡す。`enableFlightTee`、AsyncLocalStorage snapshotの扱いを含む）（パート: 新規、出典: https://github.com/facebook/react/pull/38313、2026-12-01 追記）
