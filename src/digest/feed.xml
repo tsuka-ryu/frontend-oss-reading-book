@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:19:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:18:37 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-05（土）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-05.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-05.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[WHATWG が、`<selectedcontent>` が子孫を「複製してから消す」やり方をやめ、複製の時点で除外する `clone a node` の新引数 `excludeDescendant` を DOM と HTML に入れました。TypeScript 7.1 は RC になっています。新規の脆弱性はありません。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-04（金）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-04.html</link>
