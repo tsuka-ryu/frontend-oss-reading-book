@@ -40,6 +40,7 @@
 
 - [ダイジェストについて](digest/README.md)
 - [Daily 2026-12](digest/daily/2026-12.md)
+  - [12-06（日）](digest/daily/2026-12-06.md)
   - [12-05（土）](digest/daily/2026-12-05.md)
   - [12-04（金）](digest/daily/2026-12-04.md)
   - [12-03（木）](digest/daily/2026-12-03.md)
