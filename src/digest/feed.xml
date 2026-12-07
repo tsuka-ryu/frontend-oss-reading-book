@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:18:50 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-08（火）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-08.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-08.html</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[React が、非表示の `Activity` や Suspense の裏で「更新がなかったことにされる」不具合を一気に9件直しました（根っこは「飛ばした更新の目印（lane）を消してしまう」こと）。HTML 標準の `focus()` も、フォーカスが動かないときはスクロールしないと明文化されました。新規の脆弱性（対象パッケージ）は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-07（月）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-07.html</link>
