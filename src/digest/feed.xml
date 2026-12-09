@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:17:43 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-10（木）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-10.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-10.html</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[HTML 標準が、`moveBefore()` で動かしたフォーム部品の form owner を、削除して挿入し直したときと同じようにリセットするよう直しました。Next.js はナビゲーション後のスクロール先を、新しくできたすべてのセグメントに広げました。新規の脆弱性（対象パッケージ）は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-09（水）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-09.html</link>
