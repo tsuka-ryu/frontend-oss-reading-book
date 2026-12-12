@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:17:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:17:34 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-13（日）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-13.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-13.html</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[HTML 標準で、サンドボックスされた iframe 内のフレームが親を勝手にナビゲートできてしまう穴（過去の書き換えで混入）が塞がれました。React には Suspense のスロットルを 300ms 固定から変えられる実験的オプションが入っています。新規の脆弱性（対象パッケージ）は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-12（土）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-12.html</link>
