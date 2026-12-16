@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:18:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:07:33 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-17（木）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-17.html</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[React の Fiber に、transition と `useOptimistic` の「一緒にコミットされるべきものが別々にコミットされる」不具合の修正が 6 件まとめて入りました。Svelte は `use:` アクションの非推奨化を入れて、同じ日のうちに取り消しました。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-16（水）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-16.html</link>
