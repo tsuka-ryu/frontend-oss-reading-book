@@ -480,3 +480,4 @@
 - oxcパーサーのunambiguousモード：await識別子の文をチェックポイントで巻き戻してmoduleとして再パースする設計（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/30127、2026-11-28 追記）
 - React Flightのtee（Flightの描画結果を同一プロセスのSSRへ値のまま渡す。`enableFlightTee`、AsyncLocalStorage snapshotの扱いを含む）（パート: 新規、出典: https://github.com/facebook/react/pull/38313、2026-12-01 追記）
 - Svelte の `$state` を浅い既定にする移行（`$state.deep` の導入）の設計（パート: 新規、出典: https://github.com/sveltejs/svelte/pull/19750、2026-12-21 追記）
+- HTMLのストリーミングパーサーを文書の破棄で中断する設計（再開タスクが走らなくなる経路に終了手順を足す）（パート: 新規、出典: https://github.com/whatwg/html/commit/eddeccc、2026-12-22 追記）
