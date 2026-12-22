@@ -481,3 +481,5 @@
 - React Flightのtee（Flightの描画結果を同一プロセスのSSRへ値のまま渡す。`enableFlightTee`、AsyncLocalStorage snapshotの扱いを含む）（パート: 新規、出典: https://github.com/facebook/react/pull/38313、2026-12-01 追記）
 - Svelte の `$state` を浅い既定にする移行（`$state.deep` の導入）の設計（パート: 新規、出典: https://github.com/sveltejs/svelte/pull/19750、2026-12-21 追記）
 - HTMLのストリーミングパーサーを文書の破棄で中断する設計（再開タスクが走らなくなる経路に終了手順を足す）（パート: 新規、出典: https://github.com/whatwg/html/commit/eddeccc、2026-12-22 追記）
+- Next.jsのforkサーバー：肥大化したビルドプロセスからのforkを避け、補助プロセスがパイプのハンドルだけを渡す設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/101586、2026-12-23 追記）
+- Wadoのsecond-class references：`&`を型でなく「貸す」構文にし、Rustの参照の仕事をGC前提で分解し直す設計（パート: wado、出典: https://github.com/wado-lang/wado/blob/main/docs/wep-2026-12-22-second-class-references.md、2026-12-23 追記）

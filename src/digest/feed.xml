@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:12:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:08:44 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-23（水）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-23.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-23.html</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[`@vitejs/plugin-legacy` に DOM clobbering の脆弱性（GHSA-5wmx-27cc-3x7g、Moderate）。利用者が書いた HTML の `id` ひとつでローダーを乗っ取れます。修正版は 8.2.7 / 7.2.2 / 6.1.2 で、CSP にハッシュを手書きしている人はハッシュの更新も必要です。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-22（火）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-22.html</link>
