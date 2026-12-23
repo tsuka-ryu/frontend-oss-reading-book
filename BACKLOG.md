@@ -483,3 +483,5 @@
 - HTMLのストリーミングパーサーを文書の破棄で中断する設計（再開タスクが走らなくなる経路に終了手順を足す）（パート: 新規、出典: https://github.com/whatwg/html/commit/eddeccc、2026-12-22 追記）
 - Next.jsのforkサーバー：肥大化したビルドプロセスからのforkを避け、補助プロセスがパイプのハンドルだけを渡す設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/101586、2026-12-23 追記）
 - Wadoのsecond-class references：`&`を型でなく「貸す」構文にし、Rustの参照の仕事をGC前提で分解し直す設計（パート: wado、出典: https://github.com/wado-lang/wado/blob/main/docs/wep-2026-12-22-second-class-references.md、2026-12-23 追記）
+- TurbopackのModule Federation（使う側）：登録の合図が来ないwebpackコンテナを仮想モジュールと期限つきの読み込みで包み、サーバーでの静的importはグラフの辺の種類で検出する設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/97625、2026-12-24 追記）
+- oxc_lexerの投機と配置：次の引用符を閉じる引用符と賭けて進む字句解析と、L1キャッシュの衝突を避けるビットマップの間隔（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/32131、2026-12-24 追記）
