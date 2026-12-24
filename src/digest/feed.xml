@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:14:10 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-25（金）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-25.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-25.html</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Vite 8.5 のベータ版が、`import x from './a.txt' with { type: 'text' }` のような import attributes に対応しました（実験的、既定はオフ）。Vue の Vapor Mode は、props の渡し方を作り直しています。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-24（木）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-24.html</link>

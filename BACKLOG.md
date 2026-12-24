@@ -485,3 +485,5 @@
 - Wadoのsecond-class references：`&`を型でなく「貸す」構文にし、Rustの参照の仕事をGC前提で分解し直す設計（パート: wado、出典: https://github.com/wado-lang/wado/blob/main/docs/wep-2026-12-22-second-class-references.md、2026-12-23 追記）
 - TurbopackのModule Federation（使う側）：登録の合図が来ないwebpackコンテナを仮想モジュールと期限つきの読み込みで包み、サーバーでの静的importはグラフの辺の種類で検出する設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/97625、2026-12-24 追記）
 - oxc_lexerの投機と配置：次の引用符を閉じる引用符と賭けて進む字句解析と、L1キャッシュの衝突を避けるビットマップの間隔（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/32131、2026-12-24 追記）
+- Viteのimport attributes：ブラウザが送らない属性をURLに埋め込み、モジュールの同一性（id）とファイルの場所（rawId）を分ける設計（パート: vite、出典: https://github.com/vitejs/vite/pull/24469、2026-12-25 追記）
+- VueのVapor Modeのprops受け渡し：直接読みを退けて非同期の配達を残し、単一のファクトリとPropsEffectで安くする設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16797、2026-12-25 追記）
