@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:14:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:09:12 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-26（土）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-26.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-26.html</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[oxc のフォーマッター oxfmt が、JavaScript / TypeScript のコメントの扱いを 6 本連続の PR で作り直しました。「2 回かけても結果が変わらない」ことを、Prettier との一致より優先します。Vue 3.6 は rc.21 が公開。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-25（金）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-25.html</link>

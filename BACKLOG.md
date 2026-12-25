@@ -487,3 +487,4 @@
 - oxc_lexerの投機と配置：次の引用符を閉じる引用符と賭けて進む字句解析と、L1キャッシュの衝突を避けるビットマップの間隔（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/32131、2026-12-24 追記）
 - Viteのimport attributes：ブラウザが送らない属性をURLに埋め込み、モジュールの同一性（id）とファイルの場所（rawId）を分ける設計（パート: vite、出典: https://github.com/vitejs/vite/pull/24469、2026-12-25 追記）
 - VueのVapor Modeのprops受け渡し：直接読みを退けて非同期の配達を残し、単一のファクトリとPropsEffectで安くする設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16797、2026-12-25 追記）
+- oxfmtの「すべてのトークンの隙間にコメントを入れる」テスト：正解の代わりに不変条件（何も失わない、2回整形しても同じ）を調べ、残る違反をスナップショットで固定する設計（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/32244、2026-12-26 追記）
