@@ -491,3 +491,5 @@
 - oxcのTypeScript `enum` 変換：初期化中に他人のコードから見られうるときだけ外側の変数へ先に代入し、そうでなければ `@__PURE__` を付けられる短い形を残す設計（パート: 新規、出典: https://github.com/oxc-project/oxc/pull/32319、2026-12-27 追記）
 - Next.jsのヘッダー遅延送信：`ServerResponse` を観察する相手（関数の差し替え、診断チャネル、リスナー）がいないと確かめたときだけ `writeHead` にまとめて渡し、判定できなければ遅い道へ倒す設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/103899、2026-12-28 追記）
 - tsrsの `keyof` メモ化：2回目の実行の前後で検査器の状態を比べ、副作用のない計算だけを使い回し、展開回数は足し戻す設計（パート: 新規、出典: https://github.com/oxc-project/tsrs/pull/1528、2026-12-28 追記）
+- VueのVapor Modeの `v-if`：中身が1つだとコンパイラが証明した枝では `EffectScope` を作らず、`DynamicFragment` が effect を直接持ち、KeepAliveや仮想DOMの部品のときだけその場でスコープを作る設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16846、2026-12-29 追記）
+- Wadoのエフェクトハンドラーの渡し方：グローバル変数をやめ、不変の文脈を隠れた引数で渡し、ホストが呼び返す区間だけグローバルを残す設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3330、2026-12-29 追記）
