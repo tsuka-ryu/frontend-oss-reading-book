@@ -493,3 +493,4 @@
 - tsrsの `keyof` メモ化：2回目の実行の前後で検査器の状態を比べ、副作用のない計算だけを使い回し、展開回数は足し戻す設計（パート: 新規、出典: https://github.com/oxc-project/tsrs/pull/1528、2026-12-28 追記）
 - VueのVapor Modeの `v-if`：中身が1つだとコンパイラが証明した枝では `EffectScope` を作らず、`DynamicFragment` が effect を直接持ち、KeepAliveや仮想DOMの部品のときだけその場でスコープを作る設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16846、2026-12-29 追記）
 - Wadoのエフェクトハンドラーの渡し方：グローバル変数をやめ、不変の文脈を隠れた引数で渡し、ホストが呼び返す区間だけグローバルを残す設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3330、2026-12-29 追記）
+- Wadoの同一関数の統合：値に現れない型引数を消し、本体で組を作ってから呼び先の違いで分割をくり返す、単相化の膨張を抑える設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3372、2026-12-30 追記）

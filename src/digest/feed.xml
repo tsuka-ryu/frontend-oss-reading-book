@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:10:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:09:43 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-30（水）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-30.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-30.html</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Svelte が「テンプレートの入れ子は 64 段まで」という制限を、公開の約 4 分前に撤回しました。入れ子のない長い `{:else if}` まで弾いていたためです。同じ問いに、HTML 標準は「513 段で、捨てずに置き場所を変える」と答えようとしています。新規の脆弱性は確認できませんでした。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-29（火）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-29.html</link>
