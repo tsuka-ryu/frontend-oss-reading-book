@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:09:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:09:57 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2026-12-31（木）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-31.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-31.html</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Astro が、新規の脆弱性を 6 件公開しました。開発サーバーでの任意コード実行（GHSA-jhmh-4879-hhgp、Moderate）を含みます。すべて直るのは `astro` 7.5.4 と `@astrojs/node` 11.2.3 です。ほかに Svelte 5.64.0 が公開され、Next.js は HTML に埋め込むデータの変換を 1 回の走査にまとめました。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-30（水）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-30.html</link>

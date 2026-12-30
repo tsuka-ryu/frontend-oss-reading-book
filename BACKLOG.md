@@ -494,3 +494,5 @@
 - VueのVapor Modeの `v-if`：中身が1つだとコンパイラが証明した枝では `EffectScope` を作らず、`DynamicFragment` が effect を直接持ち、KeepAliveや仮想DOMの部品のときだけその場でスコープを作る設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16846、2026-12-29 追記）
 - Wadoのエフェクトハンドラーの渡し方：グローバル変数をやめ、不変の文脈を隠れた引数で渡し、ホストが呼び返す区間だけグローバルを残す設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3330、2026-12-29 追記）
 - Wadoの同一関数の統合：値に現れない型引数を消し、本体で組を作ってから呼び先の違いで分割をくり返す、単相化の膨張を抑える設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3372、2026-12-30 追記）
+- Next.jsのFlightデータのHTML埋め込み：文字列を経由せず、256要素の早見表と最悪の膨張率から求めた安全区間でバイト列のまま1回でエスケープする設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/103969、2026-12-31 追記）
+- Wadoの「動く仕様」とミューテーションテスト：仕様を状態遷移の関数として書いて実装と突き合わせ、わざと壊した実装で仕様の穴を測る設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3408、2026-12-31 追記）
