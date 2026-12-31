@@ -39,6 +39,8 @@
 # ダイジェスト
 
 - [ダイジェストについて](digest/README.md)
+- [Daily 2027-01](digest/daily/2027-01.md)
+  - [01-01（金）](digest/daily/2027-01-01.md)
 - [Daily 2026-12](digest/daily/2026-12.md)
   - [12-31（木）](digest/daily/2026-12-31.md)
   - [12-30（水）](digest/daily/2026-12-30.md)

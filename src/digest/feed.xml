@@ -5,8 +5,15 @@
     <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/index.html</link>
     <description><![CDATA[Web仕様とフロントエンドOSSの動きを、毎朝届くニュースとしてまとめるダイジェスト。]]></description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:09:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:11:32 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[2027-01-01（金）]]></title>
+      <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2027-01-01.html</link>
+      <guid isPermaLink="true">https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2027-01-01.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[Astro が、新規の脆弱性をさらに 4 件公開しました（どれも Moderate）。XSS が 3 件、Actions の認可の抜けが 1 件です。前日に直したばかりの人も、`astro` 7.5.7 と `@astrojs/react` 7.1.12 まで上げてください。ほかに Vue 3.6 が、誰も見張っていない `computed` を「聞かれたときだけ確かめる」形に変え、サーバーのメモリー漏れを直しました。]]></description>
+    </item>
     <item>
       <title><![CDATA[2026-12-31（木）]]></title>
       <link>https://tsuka-ryu.github.io/frontend-oss-reading-book/digest/daily/2026-12-31.html</link>

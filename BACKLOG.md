@@ -496,3 +496,5 @@
 - Wadoの同一関数の統合：値に現れない型引数を消し、本体で組を作ってから呼び先の違いで分割をくり返す、単相化の膨張を抑える設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3372、2026-12-30 追記）
 - Next.jsのFlightデータのHTML埋め込み：文字列を経由せず、256要素の早見表と最悪の膨張率から求めた安全区間でバイト列のまま1回でエスケープする設計（パート: nextjs、出典: https://github.com/vercel/next.js/pull/103969、2026-12-31 追記）
 - Wadoの「動く仕様」とミューテーションテスト：仕様を状態遷移の関数として書いて実装と突き合わせ、わざと壊した実装で仕様の穴を測る設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3408、2026-12-31 追記）
+- VueのReactivityの見張られていない `computed`：逆向きの登録をやめ、全体の番号と依存ごとの番号を読むときに比べ、effect に読まれた瞬間だけ登録する設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16937、2027-01-01 追記）
+- tsrs-lintの `--incremental`：`.d.ts` に出ない事実を足した宣言の文面を名前ごとに分けてハッシュし、変更を「読み込んだ名前」で追って再検査の範囲を決める設計（パート: 新規、出典: https://github.com/oxc-project/tsrs/pull/1591、2027-01-01 追記）
