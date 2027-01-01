@@ -498,3 +498,5 @@
 - Wadoの「動く仕様」とミューテーションテスト：仕様を状態遷移の関数として書いて実装と突き合わせ、わざと壊した実装で仕様の穴を測る設計（パート: wado、出典: https://github.com/wado-lang/wado/pull/3408、2026-12-31 追記）
 - VueのReactivityの見張られていない `computed`：逆向きの登録をやめ、全体の番号と依存ごとの番号を読むときに比べ、effect に読まれた瞬間だけ登録する設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16937、2027-01-01 追記）
 - tsrs-lintの `--incremental`：`.d.ts` に出ない事実を足した宣言の文面を名前ごとに分けてハッシュし、変更を「読み込んだ名前」で追って再検査の範囲を決める設計（パート: 新規、出典: https://github.com/oxc-project/tsrs/pull/1591、2027-01-01 追記）
+- VueのReactivityのエラー伝播：下調べ中に起きた依存先のエラーを預かって「変わった」と答え、getterが読んだ時点で投げ直し、回復も変化として伝える設計（パート: vue-vapor、出典: https://github.com/vuejs/core/pull/16961、2027-01-02 追記）
+- tsrsのシンボルの隣に置くリンク：検査器が作ったシンボルの直前に検査結果を置き、再利用しない29ビットの持ち主番号で他の検査器と区別し、合わなければ表に戻る設計（パート: 新規、出典: https://github.com/oxc-project/tsrs/pull/1636、2027-01-02 追記）
